@@ -139,19 +139,18 @@
       <div class="flex items-center justify-between h-20">
         <!-- Brand & Blank Logo Slot (Drop assets/splendour-logo.jpeg to display) -->
         <div class="flex items-center gap-3.5">
-          <div id="fest-logo-slot" class="relative w-28 sm:w-32 h-12 rounded-xl bg-surface border border-dashed border-gold/60 flex items-center justify-center overflow-hidden px-2 shrink-0" title="Drop logo file at assets/splendour-logo.jpeg">
-            <!-- LOGO SLOT: assets/splendour-logo.jpeg -->
-            <img
-              src="assets/splendour-logo.jpeg"
-              alt="SPLENDOUR '27 Official Logo"
-              class="max-h-10 w-auto object-contain"
-              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
-            />
-            <div class="hidden text-center leading-tight">
-              <span class="block text-[9px] font-extrabold uppercase tracking-wider text-gold">LOGO SLOT</span>
-              <span class="block text-[8px] text-offwhite/60 font-mono">splendour-logo.jpeg</span>
-            </div>
+          <div id="fest-logo-slot" class="relative w-11 h-11 sm:w-12 sm:h-12 rounded-full overflow-hidden border-2 border-[#D4AF5A] bg-surface flex items-center justify-center shrink-0">
+          <!-- LOGO SLOT: assets/splendour-logo.jpeg -->
+          <img
+            src="assets/splendour-logo.jpeg"
+            alt="SPLENDOUR '27 Official Logo"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+          />
+          <div class="hidden text-center leading-tight px-1">
+            <span class="block text-[8px] font-extrabold uppercase tracking-wider text-gold">LOGO</span>
           </div>
+        </div>
 
           <a href="#top" class="group">
             <div class="font-display text-xl sm:text-2xl font-bold uppercase tracking-wider text-white leading-none">
@@ -992,12 +991,12 @@
           </figcaption>
         </figure>
 
-        <!-- Tab 2: Ram Lal Anand College Campus Image Slot (assets/college.jpeg) -->
+        <!-- Tab 2: Ram Lal Anand College Campus Image Slot (assets/college.jpg) -->
         <figure class="rounded-2xl bg-surface border border-gold/45 overflow-hidden shadow-stage flex flex-col">
           <div class="relative h-72 sm:h-80 bg-charcoal/90 flex items-center justify-center overflow-hidden p-4">
-            <!-- COLLEGE IMAGE SLOT: assets/college.jpeg -->
+            <!-- COLLEGE IMAGE SLOT: assets/college.jpg -->
             <img
-              src="assets/college.jpeg"
+              src="assets/college.jpg"
               alt="Ram Lal Anand College Campus, University of Delhi"
               loading="lazy"
               class="w-full h-full object-cover rounded-xl"
@@ -1008,7 +1007,7 @@
                 COLLEGE IMAGE SLOT
               </span>
               <div class="font-display text-2xl font-bold uppercase text-white">CAMPUS PHOTOGRAPH</div>
-              <p class="text-xs text-offwhite/75 mt-1.5 font-mono">assets/college.jpeg</p>
+              <p class="text-xs text-offwhite/75 mt-1.5 font-mono">assets/college.jpg</p>
             </div>
           </div>
           <figcaption class="p-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
@@ -1165,89 +1164,47 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
 
-    // 1. Expected Artists Grid (6 Blank Framed Image-and-Name Slots)
+    // 1. Expected Artists Grid
     const expectedArtistsGrid = document.getElementById('expected-artists-grid');
-    if (expectedArtistsGrid) {
-      expectedArtistsGrid.innerHTML = Array.from({ length: 6 }, (_, i) => {
-        const slotNum = i + 1;
-        const filePath = `assets/artist-expected-${slotNum}.jpeg`;
-        return `
-          <div class="rounded-2xl bg-surface border border-gold/35 overflow-hidden flex flex-col">
-            <div class="relative h-56 bg-charcoal/90 p-3 flex items-center justify-center overflow-hidden">
-              <!-- EXPECTED ARTIST SLOT ${slotNum}: ${filePath} -->
-              <img
-                src="${filePath}"
-                alt="Expected Artist Slot ${slotNum}"
-                loading="lazy"
-                class="w-full h-full object-cover rounded-xl"
-                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
-              />
-              <div class="hidden w-full h-full rounded-xl border-2 border-dashed border-gold/45 bg-surface/75 flex flex-col items-center justify-center p-4 text-center">
-                <span class="px-2.5 py-0.5 rounded bg-crimson/40 border border-gold/40 text-[10px] font-extrabold uppercase tracking-widest text-gold mb-2">
-                  LINEUP REVEALING SOON
-                </span>
-                <div class="font-display text-lg font-bold uppercase text-white">ADD IMAGE SLOT</div>
-                <span class="text-[11px] text-offwhite/65 font-mono mt-1">${filePath}</span>
-              </div>
-            </div>
-            <div class="p-4 border-t border-white/10 text-center">
-              <div class="h-6 rounded-lg border border-dashed border-white/15 bg-charcoal/60 flex items-center justify-center text-[11px] font-bold uppercase tracking-widest text-gold/85">
-                ARTIST NAME — COMING SOON
-              </div>
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    // 2. Past Artists Grid (All 14 Artists with Empty Image Slots)
-    const pastArtists = [
-      'Akhil Sachdeva',
-      'Mohamad Irfan',
-      'Shivam Chowhan',
-      'Kunal BBX',
-      'Khasa Aala Chahar',
-      'Sufinama',
-      'Jassi Gill',
-      'Babbal Rai',
-      'Spectra Music',
-      'Ndee Kundu',
-      'Gippy Grewal',
-      'DJ Suit Up',
-      'Hmshakls',
-      'Revoic'
-    ];
+if (expectedArtistsGrid) {
+  expectedArtistsGrid.className = 'w-full';
+  expectedArtistsGrid.innerHTML = `
+    <div class="rounded-2xl overflow-hidden bg-charcoal border border-gold/40 p-4 sm:p-6 flex items-center justify-center">
+      <!-- SINGLE IMAGE SLOT: assets/expected-artists-banner.jpeg -->
+      <img
+        src="assets/expected-artists-banner.jpeg"
+        alt="SPLENDOUR '27 Expected Artists Lineup"
+        class="w-full h-auto max-h-[540px] object-contain mx-auto rounded-xl"
+        onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+      />
+      <div class="hidden py-14 text-center">
+        <span class="block text-xs font-extrabold uppercase tracking-wider text-gold">EXPECTED ARTISTS BANNER SLOT</span>
+        <span class="block text-xs text-offwhite/60 font-mono mt-1">assets/expected-artists-banner.jpeg</span>
+      </div>
+    </div>
+  `;
+}
+    // 2. Past Artists Grid 
 
     const pastArtistsGrid = document.getElementById('past-artists-grid');
-    if (pastArtistsGrid) {
-      pastArtistsGrid.innerHTML = pastArtists.map((artistName, idx) => {
-        const slotNum = idx + 1;
-        const filePath = `assets/artist-past-${slotNum}.jpeg`;
-        return `
-          <div class="rounded-2xl bg-surface border border-white/12 hover:border-gold/55 overflow-hidden flex flex-col transition-all">
-            <div class="relative h-36 bg-charcoal/90 p-2 flex items-center justify-center overflow-hidden">
-              <!-- PAST ARTIST ${slotNum}: ${filePath} -->
-              <img
-                src="${filePath}"
-                alt="${artistName}"
-                loading="lazy"
-                class="w-full h-full object-cover rounded-xl"
-                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
-              />
-              <div class="hidden w-full h-full rounded-xl border border-dashed border-gold/40 bg-surface/75 flex flex-col items-center justify-center p-2 text-center">
-                <span class="text-[9px] font-extrabold uppercase tracking-wider text-gold">ADD ARTIST IMAGE</span>
-                <span class="text-[8px] text-offwhite/55 font-mono mt-0.5">artist-past-${slotNum}.jpeg</span>
-              </div>
-            </div>
-            <div class="p-3 border-t border-white/10 text-center flex-1 flex items-center justify-center">
-              <div class="font-display text-sm sm:text-base font-bold uppercase text-white leading-tight">
-                ${artistName}
-              </div>
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
+if (pastArtistsGrid) {
+  pastArtistsGrid.className = 'w-full';
+  pastArtistsGrid.innerHTML = `
+    <div class="rounded-2xl overflow-hidden bg-charcoal border border-crimson/60 p-4 sm:p-6 flex items-center justify-center">
+      <!-- SINGLE IMAGE SLOT: assets/past-artists-banner.jpeg -->
+      <img
+        src="assets/past-artists-banner.jpeg"
+        alt="SPLENDOUR Past Artists Lineup"
+        class="w-full h-auto max-h-[540px] object-contain mx-auto rounded-xl"
+        onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+      />
+      <div class="hidden py-14 text-center">
+        <span class="block text-xs font-extrabold uppercase tracking-wider text-gold">PAST ARTISTS BANNER SLOT</span>
+        <span class="block text-xs text-offwhite/60 font-mono mt-1">assets/past-artists-banner.jpeg</span>
+      </div>
+    </div>
+  `;
+}
 
     // 3. Past Media Partners Grid (10 Empty Framed Logo Slots)
     const mediaPartnersGrid = document.getElementById('media-partners-grid');
@@ -1274,38 +1231,8 @@
       }).join('');
     }
 
-    // 4. Major Past Sponsors Grid (All 28 Brands with Empty Logo Slots)
-    const majorPastSponsors = [
-      'Pepsi',
-      'Coke Studio',
-      'Taco Bell',
-      'Monster',
-      'Nescafé',
-      'JioSaavn',
-      'Sparx',
-      'Royal Enfield',
-      'TVS',
-      'Honda',
-      'EaseMyTrip',
-      'AbhiBus',
-      'Unacademy',
-      'Drishti',
-      'LIC',
-      'Union Bank',
-      'StockGro',
-      'EazyDiner',
-      'Denver',
-      'Envy',
-      'Fresca',
-      'Evepaper',
-      'Viberse',
-      'SkyJumper',
-      'Gem Mines',
-      'Laminex',
-      'Indian Mountaineering Foundation',
-      'Sponsor-Hub'
-    ];
-
+    // 4. Major Past Sponsors Grid 
+    
     const pastSponsorsGrid = document.getElementById('past-sponsors-grid');
     if (pastSponsorsGrid) {
       pastSponsorsGrid.innerHTML = majorPastSponsors.map((brandName, idx) => {
