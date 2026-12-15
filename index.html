@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPLENDOUR '27 | Zindagi Unplugged — Ram Lal Anand College, DU</title>
+  <meta name="description" content="SPLENDOUR '27 — Zindagi Unplugged: Raw and Unfiltered. The 3-day annual cultural fest of Ram Lal Anand College, University of Delhi, presented by the Students' Union in March 2027." />
+
+  <!-- Google Fonts: Oswald (Display) & Montserrat (Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            charcoal: '#141213',
+            surface: '#1C181A',
+            crimson: '#8B151B',
+            crimsonDark: '#5F0D11',
+            gold: '#D4AF5A',
+            goldLight: '#E5C675',
+            offwhite: '#F5F0EB'
+          },
+          fontFamily: {
+            display: ['Oswald', 'sans-serif'],
+            sans: ['Montserrat', 'sans-serif']
+          },
+          boxShadow: {
+            stage: '0 20px 50px -15px rgba(0, 0, 0, 0.75)',
+            goldGlow: '0 0 28px rgba(212, 175, 90, 0.22)',
+            crimsonGlow: '0 0 36px rgba(139, 21, 27, 0.45)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Base Palette & Typography */
+    body {
+      background-color: #141213;
+      color: #F5F0EB;
+      font-family: 'Montserrat', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Oswald', sans-serif;
+      letter-spacing: 0.03em;
+    }
+
+    /* Stage Spotlight & Unplugged Texture */
+    .hero-backdrop {
+      background:
+        radial-gradient(circle at 16% 20%, rgba(139, 21, 27, 0.52) 0%, transparent 48%),
+        radial-gradient(circle at 84% 25%, rgba(212, 175, 90, 0.16) 0%, transparent 44%),
+        radial-gradient(circle at 50% 90%, rgba(139, 21, 27, 0.35) 0%, transparent 55%),
+        linear-gradient(180deg, #141213 0%, #191517 55%, #141213 100%);
+    }
+
+    /* Torn-Paper / Collage Stage Divider */
+    .torn-top {
+      position: relative;
+    }
+    .torn-top::before {
+      content: "";
+      position: absolute;
+      top: -12px;
+      left: 0;
+      width: 100%;
+      height: 13px;
+      background-image:
+        linear-gradient(135deg, transparent 50%, #1C181A 50%),
+        linear-gradient(225deg, transparent 50%, #1C181A 50%);
+      background-size: 24px 13px;
+      background-repeat: repeat-x;
+      pointer-events: none;
+    }
+
+    /* Subtle Unplugged Acoustic String Accent */
+    .acoustic-strings {
+      background-image: repeating-linear-gradient(
+        90deg,
+        rgba(212, 175, 90, 0.05) 0px,
+        rgba(212, 175, 90, 0.05) 1px,
+        transparent 1px,
+        transparent 44px
+      );
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #141213;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #8B151B;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF5A;
+    }
+  </style>
+</head>
+<body id="top" class="antialiased selection:bg-crimson selection:text-white">
+
+  <!-- =======================================================================
+       1. TOP INSTITUTIONAL CREDENTIALS RIBBON
+       ======================================================================= -->
+  <div class="bg-crimsonDark border-b border-gold/30 text-white text-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col xl:flex-row items-center justify-between gap-1.5 text-center xl:text-left">
+      <div class="font-bold tracking-wider uppercase flex flex-wrap items-center justify-center xl:justify-start gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-gold"></span>
+        <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="underline decoration-gold/70 hover:text-gold transition-colors">RAM LAL ANAND COLLEGE</a>
+        <span>(EST. 1964) <span class="text-gold mx-1">|</span> UNIVERSITY OF DELHI</span>
+      </div>
+      <div class="text-offwhite/90 font-medium tracking-wide text-[11px] sm:text-xs">
+        NAAC Accredited <span class="text-gold font-bold">'A+'</span> Grade
+        <span class="mx-1.5 text-gold/60">•</span>
+        NIRF Rank <span class="text-gold font-bold">#90</span>
+        <span class="mx-1.5 text-gold/60">•</span>
+        ISO 21001:2018 &amp; ISO 9001:2015 Certified
+      </div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       2. STICKY NAVIGATION BAR WITH DEDICATED LOGO SLOT
+       ======================================================================= -->
+  <header class="sticky top-0 z-40 bg-charcoal/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand & Blank Logo Slot (Drop assets/splendour-logo.png to display) -->
+        <div class="flex items-center gap-3.5">
+          <div id="fest-logo-slot" class="relative w-28 sm:w-32 h-12 rounded-xl bg-surface border border-dashed border-gold/60 flex items-center justify-center overflow-hidden px-2 shrink-0" title="Drop logo file at assets/splendour-logo.png">
+            <!-- LOGO SLOT: assets/splendour-logo.png -->
+            <img
+              src="assets/splendour-logo.png"
+              alt="SPLENDOUR '27 Official Logo"
+              class="max-h-10 w-auto object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden text-center leading-tight">
+              <span class="block text-[9px] font-extrabold uppercase tracking-wider text-gold">LOGO SLOT</span>
+              <span class="block text-[8px] text-offwhite/60 font-mono">splendour-logo.png</span>
+            </div>
+          </div>
+
+          <a href="#top" class="group">
+            <div class="font-display text-xl sm:text-2xl font-bold uppercase tracking-wider text-white leading-none">
+              SPLENDOUR <span class="text-gold">'27</span>
+            </div>
+            <div class="text-[10px] sm:text-[11px] uppercase tracking-widest text-offwhite/75 font-semibold mt-0.5">
+              Zindagi Unplugged
+            </div>
+          </a>
+        </div>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-5 xl:space-x-6 text-xs font-bold uppercase tracking-wider">
+          <a href="#about" class="text-offwhite/80 hover:text-gold transition-colors">About</a>
+          <a href="#events" class="text-offwhite/80 hover:text-gold transition-colors">Events</a>
+          <a href="#artists" class="text-offwhite/80 hover:text-gold transition-colors">Artists</a>
+          <a href="#media-partners" class="text-offwhite/80 hover:text-gold transition-colors">Media</a>
+          <a href="#past-moments" class="text-offwhite/80 hover:text-gold transition-colors">Archive</a>
+          <a href="#leadership-campus" class="text-offwhite/80 hover:text-gold transition-colors">Campus</a>
+          <a href="#partner-desk" class="px-4 py-2.5 rounded-xl bg-crimson hover:bg-crimson/90 text-white border border-gold/50 shadow-crimsonGlow transition-all">
+            Partner With Us
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-label="Open Navigation Menu" class="lg:hidden p-2.5 rounded-xl bg-surface border border-white/15 text-offwhite hover:text-gold focus:outline-none">
+          <svg id="icon-menu-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-menu-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-surface border-b border-white/10 px-4 pt-3 pb-5 space-y-2">
+      <a href="#about" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold uppercase tracking-wider text-offwhite hover:bg-crimson/30 hover:text-gold">About RLAC &amp; Splendour</a>
+      <a href="#events" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold uppercase tracking-wider text-offwhite hover:bg-crimson/30 hover:text-gold">Events &amp; Verticals (Coming Soon)</a>
+      <a href="#artists" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold uppercase tracking-wider text-offwhite hover:bg-crimson/30 hover:text-gold">Artists Lineup</a>
+      <a href="#media-partners" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold uppercase tracking-wider text-offwhite hover:bg-crimson/30 hover:text-gold">Past Media Partners</a>
+      <a href="#past-moments" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold uppercase tracking-wider text-offwhite hover:bg-crimson/30 hover:text-gold">Archive &amp; Past Sponsors</a>
+      <a href="#leadership-campus" class="mobile-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold uppercase tracking-wider text-offwhite hover:bg-crimson/30 hover:text-gold">President &amp; Campus</a>
+      <a href="#partner-desk" class="mobile-link block text-center mt-2 px-4 py-3 rounded-xl bg-crimson text-white font-bold uppercase tracking-wider text-sm border border-gold/50">
+        Partner &amp; Sponsorship Desk
+      </a>
+    </div>
+  </header>
+
+  <!-- =======================================================================
+       3. HERO SECTION & LIVE MARCH 2027 COUNTDOWN
+       ======================================================================= -->
+  <section class="hero-backdrop acoustic-strings pt-12 pb-16 sm:pt-16 sm:pb-24 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Hero Content -->
+        <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
+          <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-3.5 py-1.5 rounded-full bg-crimson/30 border border-gold/45 text-gold text-xs font-bold uppercase tracking-widest">
+            <span>ANNUAL CULTURAL FEST • MARCH 2027</span>
+            <span>•</span>
+            <span>3-DAY EXTRAVAGANZA</span>
+          </div>
+
+          <h1 class="font-display text-5xl sm:text-7xl font-bold uppercase text-white leading-[0.96] tracking-wide">
+            SPLENDOUR <span class="text-gold">'27</span>
+          </h1>
+
+          <p class="font-display text-2xl sm:text-3xl font-semibold uppercase text-gold tracking-wide">
+            ZINDAGI UNPLUGGED: RAW AND UNFILTERED
+          </p>
+
+          <p class="text-sm sm:text-base text-offwhite/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Presented by the Students' Union of
+            <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="underline decoration-gold/75 text-white font-semibold hover:text-gold transition-colors">Ram Lal Anand College</a>,
+            University of Delhi — three days of unfiltered music, pronite energy, society competitions, campus stalls, and rides.
+          </p>
+
+          <!-- Hero CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+            <a href="#events" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-crimson hover:bg-crimson/90 text-white font-bold uppercase tracking-wider text-xs sm:text-sm border border-gold/60 shadow-crimsonGlow transition-all">
+              Explore Events (Coming Soon)
+            </a>
+            <a href="#past-moments" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-surface hover:bg-charcoal text-gold font-bold uppercase tracking-wider text-xs sm:text-sm border border-gold/45 transition-all">
+              View Past Archive
+            </a>
+            <a href="#partner-desk" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gold hover:bg-goldLight text-charcoal font-extrabold uppercase tracking-wider text-xs sm:text-sm transition-all">
+              Partner With Us
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Countdown & Institutional Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-surface/95 border border-gold/45 p-6 sm:p-7 shadow-stage">
+            <div class="flex items-center justify-between gap-2 pb-4 border-b border-white/10">
+              <div>
+                <div class="text-[11px] font-bold uppercase tracking-widest text-gold">LIVE COUNTDOWN</div>
+                <div class="font-display text-xl sm:text-2xl font-bold uppercase text-white mt-0.5">MARCH 18, 2027 • NEW DELHI</div>
+              </div>
+              <span class="px-3 py-1 rounded-full bg-crimson text-white text-[10px] font-extrabold uppercase tracking-widest border border-gold/40">
+                3 DAYS LIVE
+              </span>
+            </div>
+
+            <!-- Countdown Grid -->
+            <div class="grid grid-cols-4 gap-2.5 my-5 text-center">
+              <div class="p-3 rounded-xl bg-charcoal border border-white/10">
+                <div id="cd-days" class="font-display text-2xl sm:text-3xl font-bold text-gold">00</div>
+                <div class="text-[10px] font-bold uppercase tracking-wider text-offwhite/70 mt-0.5">Days</div>
+              </div>
+              <div class="p-3 rounded-xl bg-charcoal border border-white/10">
+                <div id="cd-hours" class="font-display text-2xl sm:text-3xl font-bold text-white">00</div>
+                <div class="text-[10px] font-bold uppercase tracking-wider text-offwhite/70 mt-0.5">Hours</div>
+              </div>
+              <div class="p-3 rounded-xl bg-charcoal border border-white/10">
+                <div id="cd-minutes" class="font-display text-2xl sm:text-3xl font-bold text-gold">00</div>
+                <div class="text-[10px] font-bold uppercase tracking-wider text-offwhite/70 mt-0.5">Mins</div>
+              </div>
+              <div class="p-3 rounded-xl bg-charcoal border border-white/10">
+                <div id="cd-seconds" class="font-display text-2xl sm:text-3xl font-bold text-crimson">00</div>
+                <div class="text-[10px] font-bold uppercase tracking-wider text-offwhite/70 mt-0.5">Secs</div>
+              </div>
+            </div>
+
+            <div class="space-y-2.5 text-xs text-offwhite/85 pt-3 border-t border-white/10">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-offwhite/65">Host Institution:</span>
+                <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="font-semibold text-gold underline decoration-gold/50 hover:text-white transition-colors text-right">
+                  Ram Lal Anand College, DU
+                </a>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-offwhite/65">Accreditations:</span>
+                <span class="font-semibold text-white text-right">NAAC 'A+' • NIRF #90 • ISO Certified</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-offwhite/65">Official Desk:</span>
+                <a href="mailto:studentunion@rla.du.ac.in,splendour@rla.du.ac.in" class="font-semibold text-gold hover:underline text-right">
+                  studentunion@rla.du.ac.in
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       4. REACH & IMPACT METRICS BAND
+       ======================================================================= -->
+  <section id="metrics" class="torn-top bg-surface py-14 sm:py-16 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold">REACH &amp; IMPACT METRICS</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">
+          CAMPUS FOOTFALL &amp; DIGITAL AMPLIFICATION
+        </h2>
+        <p class="mt-2 text-xs sm:text-sm text-offwhite/75">
+          Connecting brands and performers with <strong class="text-gold">17–25 Yrs</strong> youth across
+          <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="underline decoration-gold/70 text-white hover:text-gold transition-colors">Ram Lal Anand College</a>
+          and Delhi-NCR campuses.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <div class="rounded-2xl bg-charcoal border border-gold/35 p-5 text-center hover:border-gold transition-colors">
+          <div class="font-display text-3xl sm:text-4xl font-bold text-gold">35,000+</div>
+          <div class="mt-1.5 text-[11px] font-bold uppercase tracking-wider text-white">Expected Footfall</div>
+        </div>
+        <div class="rounded-2xl bg-charcoal border border-crimson/55 p-5 text-center hover:border-gold transition-colors">
+          <div class="font-display text-3xl sm:text-4xl font-bold text-white">40+</div>
+          <div class="mt-1.5 text-[11px] font-bold uppercase tracking-wider text-gold">Participating Colleges</div>
+        </div>
+        <div class="rounded-2xl bg-charcoal border border-gold/35 p-5 text-center hover:border-gold transition-colors">
+          <div class="font-display text-3xl sm:text-4xl font-bold text-gold">900K+</div>
+          <div class="mt-1.5 text-[11px] font-bold uppercase tracking-wider text-white">Instagram Reach</div>
+        </div>
+        <div class="rounded-2xl bg-charcoal border border-crimson/55 p-5 text-center hover:border-gold transition-colors">
+          <div class="font-display text-3xl sm:text-4xl font-bold text-gold">1000K+</div>
+          <div class="mt-1.5 text-[11px] font-bold uppercase tracking-wider text-white">Total Reach</div>
+        </div>
+        <div class="rounded-2xl bg-charcoal border border-gold/35 p-5 text-center hover:border-gold transition-colors">
+          <div class="font-display text-3xl sm:text-4xl font-bold text-white">20+</div>
+          <div class="mt-1.5 text-[11px] font-bold uppercase tracking-wider text-gold">Active Society Pages</div>
+        </div>
+        <div class="rounded-2xl bg-charcoal border border-crimson/55 p-5 text-center hover:border-gold transition-colors">
+          <div class="font-display text-2xl sm:text-3xl font-bold text-gold">17–25 YRS</div>
+          <div class="mt-1.5 text-[11px] font-bold uppercase tracking-wider text-white">Youth Demographic</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       5. ABOUT RAM LAL ANAND COLLEGE & ABOUT SPLENDOUR '27
+       ======================================================================= -->
+  <section id="about" class="py-16 sm:py-24 bg-charcoal border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+        <!-- About Ram Lal Anand College -->
+        <div class="lg:col-span-6 rounded-2xl bg-surface border border-white/10 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="inline-block px-3 py-1 rounded-lg bg-crimson/30 border border-crimson text-gold text-xs font-bold uppercase tracking-widest mb-3">
+              ABOUT <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">RAM LAL ANAND COLLEGE</a>
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white leading-tight">
+              INSTITUTIONAL EXCELLENCE SINCE 1964
+            </h2>
+            <p class="mt-4 text-offwhite/85 text-sm sm:text-base leading-relaxed">
+              Established in <strong class="text-white">1964</strong> at Benito Juarez Road, South Campus,
+              <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="underline decoration-gold/75 text-white font-semibold hover:text-gold transition-colors">Ram Lal Anand College</a>
+              is a premier constituent college of the <strong class="text-white">University of Delhi</strong>. Accredited by <strong class="text-gold">NAAC with an 'A+' Grade</strong>, ranked <strong class="text-gold">NIRF #90</strong>, and <strong class="text-white">ISO 21001:2018 &amp; ISO 9001:2015 Certified</strong>, the college is celebrated for its academic rigor, vibrant student societies, and top-tier Delhi University campus infrastructure.
+            </p>
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap gap-2 text-[11px] font-bold uppercase tracking-wider">
+            <span class="px-3 py-1 rounded-full bg-crimson/35 border border-crimson text-white">Est. 1964</span>
+            <span class="px-3 py-1 rounded-full bg-charcoal border border-gold/45 text-gold">NAAC 'A+' Grade</span>
+            <span class="px-3 py-1 rounded-full bg-charcoal border border-gold/45 text-gold">NIRF Rank #90</span>
+            <span class="px-3 py-1 rounded-full bg-charcoal border border-white/15 text-offwhite">ISO 21001:2018 &amp; 9001:2015</span>
+            <span class="px-3 py-1 rounded-full bg-charcoal border border-white/15 text-offwhite">South Campus, DU</span>
+          </div>
+        </div>
+
+        <!-- About Splendour '27 -->
+        <div class="lg:col-span-6 rounded-2xl bg-surface border border-gold/35 p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="inline-block px-3 py-1 rounded-lg bg-gold/15 border border-gold/45 text-gold text-xs font-bold uppercase tracking-widest mb-3">
+              ABOUT SPLENDOUR '27 • ZINDAGI UNPLUGGED
+            </div>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white leading-tight">
+              THREE DAYS OF RAW &amp; UNFILTERED CULTURE
+            </h2>
+            <p class="mt-4 text-offwhite/85 text-sm sm:text-base leading-relaxed">
+              Presented by the Students' Union of
+              <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="underline decoration-gold/75 text-white font-semibold hover:text-gold transition-colors">Ram Lal Anand College</a>,
+              <strong class="text-white">SPLENDOUR '27</strong> brings together <strong class="text-gold">high-energy Pronites</strong>, live celebrity and indie artists, inter-college society competitions across 40+ institutions, curated food &amp; activation stalls, and carnival rides under the theme <strong class="text-white">"Zindagi Unplugged: Raw and Unfiltered"</strong>.
+            </p>
+          </div>
+
+          <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+            <div class="p-3 rounded-xl bg-charcoal border border-white/10">
+              <div class="font-display text-lg font-bold text-gold uppercase">PRONITES</div>
+              <div class="text-[11px] text-offwhite/70 mt-0.5">Live Headliners</div>
+            </div>
+            <div class="p-3 rounded-xl bg-charcoal border border-white/10">
+              <div class="font-display text-lg font-bold text-white uppercase">VERTICALS</div>
+              <div class="text-[11px] text-offwhite/70 mt-0.5">6 Core Tracks</div>
+            </div>
+            <div class="p-3 rounded-xl bg-charcoal border border-white/10">
+              <div class="font-display text-lg font-bold text-gold uppercase">STALLS</div>
+              <div class="text-[11px] text-offwhite/70 mt-0.5">Food &amp; Brands</div>
+            </div>
+            <div class="p-3 rounded-xl bg-charcoal border border-white/10">
+              <div class="font-display text-lg font-bold text-white uppercase">RIDES</div>
+              <div class="text-[11px] text-offwhite/70 mt-0.5">Campus Carnival</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       6. EVENTS & FLAGSHIP VERTICALS (ALL BLANK DETAILS + "COMING SOON")
+       ======================================================================= -->
+  <section id="events" class="py-16 sm:py-24 bg-surface border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-crimson/35 border border-gold/50 text-gold text-xs font-bold uppercase tracking-widest mb-2">
+          <span>EVENTS &amp; FLAGSHIP VERTICALS • ALL COMING SOON</span>
+        </div>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-1">
+          FESTIVAL VERTICALS
+        </h2>
+        <p class="mt-2.5 text-xs sm:text-sm text-offwhite/75">
+          All competition rulebooks, schedules, and registration links for SPLENDOUR '27 are <strong class="text-gold">COMING SOON</strong>.
+        </p>
+      </div>
+
+      <!-- 6 Core Verticals Grid (Schedules & Rules Blank — Marked COMING SOON) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 1. Dance -->
+        <article class="rounded-2xl bg-charcoal border border-white/12 hover:border-gold/55 p-6 flex flex-col justify-between min-h-[210px] transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">VERTICAL 01</span>
+            <span class="px-3 py-1 rounded-full bg-crimson text-white text-[10px] font-extrabold uppercase tracking-widest border border-gold/50">
+              COMING SOON
+            </span>
+          </div>
+          <div class="my-5">
+            <h3 class="font-display text-3xl font-bold uppercase text-white">DANCE</h3>
+            <div class="mt-3 h-10 rounded-xl border border-dashed border-white/15 bg-surface/50 flex items-center justify-center text-[11px] uppercase tracking-widest text-offwhite/50">
+              Schedule &amp; Rules — Coming Soon
+            </div>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+            <span class="text-offwhite/60">Registrations</span>
+            <span class="font-extrabold uppercase tracking-wider text-gold">COMING SOON</span>
+          </div>
+        </article>
+
+        <!-- 2. Singing -->
+        <article class="rounded-2xl bg-charcoal border border-white/12 hover:border-gold/55 p-6 flex flex-col justify-between min-h-[210px] transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">VERTICAL 02</span>
+            <span class="px-3 py-1 rounded-full bg-crimson text-white text-[10px] font-extrabold uppercase tracking-widest border border-gold/50">
+              COMING SOON
+            </span>
+          </div>
+          <div class="my-5">
+            <h3 class="font-display text-3xl font-bold uppercase text-white">SINGING</h3>
+            <div class="mt-3 h-10 rounded-xl border border-dashed border-white/15 bg-surface/50 flex items-center justify-center text-[11px] uppercase tracking-widest text-offwhite/50">
+              Schedule &amp; Rules — Coming Soon
+            </div>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+            <span class="text-offwhite/60">Registrations</span>
+            <span class="font-extrabold uppercase tracking-wider text-gold">COMING SOON</span>
+          </div>
+        </article>
+
+        <!-- 3. Drama -->
+        <article class="rounded-2xl bg-charcoal border border-white/12 hover:border-gold/55 p-6 flex flex-col justify-between min-h-[210px] transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">VERTICAL 03</span>
+            <span class="px-3 py-1 rounded-full bg-crimson text-white text-[10px] font-extrabold uppercase tracking-widest border border-gold/50">
+              COMING SOON
+            </span>
+          </div>
+          <div class="my-5">
+            <h3 class="font-display text-3xl font-bold uppercase text-white">DRAMA</h3>
+            <div class="mt-3 h-10 rounded-xl border border-dashed border-white/15 bg-surface/50 flex items-center justify-center text-[11px] uppercase tracking-widest text-offwhite/50">
+              Schedule &amp; Rules — Coming Soon
+            </div>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+            <span class="text-offwhite/60">Registrations</span>
+            <span class="font-extrabold uppercase tracking-wider text-gold">COMING SOON</span>
+          </div>
+        </article>
+
+        <!-- 4. Debate -->
+        <article class="rounded-2xl bg-charcoal border border-white/12 hover:border-gold/55 p-6 flex flex-col justify-between min-h-[210px] transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">VERTICAL 04</span>
+            <span class="px-3 py-1 rounded-full bg-crimson text-white text-[10px] font-extrabold uppercase tracking-widest border border-gold/50">
+              COMING SOON
+            </span>
+          </div>
+          <div class="my-5">
+            <h3 class="font-display text-3xl font-bold uppercase text-white">DEBATE</h3>
+            <div class="mt-3 h-10 rounded-xl border border-dashed border-white/15 bg-surface/50 flex items-center justify-center text-[11px] uppercase tracking-widest text-offwhite/50">
+              Schedule &amp; Rules — Coming Soon
+            </div>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+            <span class="text-offwhite/60">Registrations</span>
+            <span class="font-extrabold uppercase tracking-wider text-gold">COMING SOON</span>
+          </div>
+        </article>
+
+        <!-- 5. Photography -->
+        <article class="rounded-2xl bg-charcoal border border-white/12 hover:border-gold/55 p-6 flex flex-col justify-between min-h-[210px] transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">VERTICAL 05</span>
+            <span class="px-3 py-1 rounded-full bg-crimson text-white text-[10px] font-extrabold uppercase tracking-widest border border-gold/50">
+              COMING SOON
+            </span>
+          </div>
+          <div class="my-5">
+            <h3 class="font-display text-3xl font-bold uppercase text-white">PHOTOGRAPHY</h3>
+            <div class="mt-3 h-10 rounded-xl border border-dashed border-white/15 bg-surface/50 flex items-center justify-center text-[11px] uppercase tracking-widest text-offwhite/50">
+              Schedule &amp; Rules — Coming Soon
+            </div>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+            <span class="text-offwhite/60">Registrations</span>
+            <span class="font-extrabold uppercase tracking-wider text-gold">COMING SOON</span>
+          </div>
+        </article>
+
+        <!-- 6. Informals & Workshops -->
+        <article class="rounded-2xl bg-charcoal border border-white/12 hover:border-gold/55 p-6 flex flex-col justify-between min-h-[210px] transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">VERTICAL 06</span>
+            <span class="px-3 py-1 rounded-full bg-crimson text-white text-[10px] font-extrabold uppercase tracking-widest border border-gold/50">
+              COMING SOON
+            </span>
+          </div>
+          <div class="my-5">
+            <h3 class="font-display text-3xl font-bold uppercase text-white">INFORMALS &amp; WORKSHOPS</h3>
+            <div class="mt-3 h-10 rounded-xl border border-dashed border-white/15 bg-surface/50 flex items-center justify-center text-[11px] uppercase tracking-widest text-offwhite/50">
+              Schedule &amp; Rules — Coming Soon
+            </div>
+          </div>
+          <div class="pt-3 border-t border-white/10 flex items-center justify-between text-xs">
+            <span class="text-offwhite/60">Registrations</span>
+            <span class="font-extrabold uppercase tracking-wider text-gold">COMING SOON</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       7. ARTISTS LINEUP (PAST ARTISTS + EMPTY EXPECTED ARTISTS IMAGE SLOTS)
+       ======================================================================= -->
+  <section id="artists" class="py-16 sm:py-24 bg-charcoal border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <!-- Expected Artists: 6 Empty Framed Image & Name Placeholder Slots -->
+      <div>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">SPLENDOUR '27 HEADLINERS</span>
+            <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-1">
+              EXPECTED ARTISTS
+            </h2>
+          </div>
+          <span class="self-start sm:self-auto px-3.5 py-1.5 rounded-full bg-crimson text-white text-xs font-extrabold uppercase tracking-widest border border-gold/50">
+            LINEUP REVEALING SOON
+          </span>
+        </div>
+
+        <div id="expected-artists-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated cleanly via JS with assets/artist-expected-1.jpg .. artist-expected-6.jpg -->
+        </div>
+      </div>
+
+      <!-- Past Artists: All 14 Artists with Empty Image Slots -->
+      <div>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">STAGE LEGACY AT <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">RAM LAL ANAND COLLEGE</a></span>
+            <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-1">
+              PAST ARTISTS
+            </h2>
+          </div>
+          <p class="text-xs text-offwhite/70">
+            Drop artist photos at <code class="text-gold">assets/artist-past-1.jpg</code> – <code class="text-gold">assets/artist-past-14.jpg</code>
+          </p>
+        </div>
+
+        <div id="past-artists-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
+          <!-- Populated cleanly via JS with assets/artist-past-1.jpg .. artist-past-14.jpg -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       8. PAST MEDIA PARTNERS (10 EMPTY FRAMED LOGO SLOTS)
+       ======================================================================= -->
+  <section id="media-partners" class="py-16 sm:py-24 bg-surface border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold">CAMPUS &amp; BROADCAST AMPLIFICATION</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-1">
+          PAST MEDIA PARTNERS
+        </h2>
+        <p class="mt-2.5 text-xs sm:text-sm text-offwhite/75">
+          Pre-wired logo slots (<code class="text-gold">assets/media-1.png</code> through <code class="text-gold">assets/media-10.png</code>) ready for media partner logos.
+        </p>
+      </div>
+
+      <div id="media-partners-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+        <!-- Populated cleanly via JS with assets/media-1.png .. media-10.png -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       9. READ-ONLY ARCHIVE SECTION (#past-moments: FEST HIGHLIGHTS & 28 PAST SPONSORS)
+       ======================================================================= -->
+  <section id="past-moments" class="py-16 sm:py-24 bg-charcoal border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+      <!-- Last Year's Fest Moments -->
+      <div>
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold">FESTIVAL ARCHIVE • READ-ONLY GALLERY</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-1">
+            LAST YEAR'S FEST MOMENTS
+          </h2>
+          <p class="mt-2.5 text-xs sm:text-sm text-offwhite/80">
+            Captured across <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="underline decoration-gold/75 text-white hover:text-gold transition-colors">Ram Lal Anand College</a> stages, archways, and campus grounds.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <figure class="rounded-2xl bg-surface border border-gold/35 overflow-hidden shadow-stage group">
+            <div class="relative h-56 bg-gradient-to-br from-crimsonDark via-crimson to-charcoal overflow-hidden">
+              <!-- FEST PHOTO 1: assets/fest-1.jpg -->
+              <img
+                src="assets/fest-1.jpg"
+                alt="Pronite Main Stage at SPLENDOUR"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center p-5 text-center border-2 border-dashed border-gold/40">
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-gold mb-1">FEST PHOTO SLOT 01 • assets/fest-1.jpg</span>
+                <div class="font-display text-2xl font-bold uppercase text-white">PRONITE MAIN STAGE</div>
+                <p class="text-xs text-offwhite/75 mt-1">Live concert lighting &amp; crowd energy</p>
+              </div>
+            </div>
+            <figcaption class="p-4 flex items-center justify-between gap-2 border-t border-white/10">
+              <span class="font-semibold text-xs sm:text-sm text-white">Pronite Live Stage &amp; Crowd</span>
+              <span class="text-[11px] font-bold uppercase text-gold">Front Lawn</span>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-2xl bg-surface border border-gold/35 overflow-hidden shadow-stage group">
+            <div class="relative h-56 bg-gradient-to-br from-charcoal via-crimsonDark to-charcoal overflow-hidden">
+              <!-- FEST PHOTO 2: assets/fest-2.jpg -->
+              <img
+                src="assets/fest-2.jpg"
+                alt="Entrance Arch Gate at Ram Lal Anand College"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center p-5 text-center border-2 border-dashed border-gold/40">
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-gold mb-1">FEST PHOTO SLOT 02 • assets/fest-2.jpg</span>
+                <div class="font-display text-2xl font-bold uppercase text-white">ENTRANCE ARCH GATE</div>
+                <p class="text-xs text-offwhite/75 mt-1">Welcome gateway &amp; partner visibility</p>
+              </div>
+            </div>
+            <figcaption class="p-4 flex items-center justify-between gap-2 border-t border-white/10">
+              <span class="font-semibold text-xs sm:text-sm text-white">Campus Entrance Arch Gate</span>
+              <span class="text-[11px] font-bold uppercase text-gold">Main Gate</span>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-2xl bg-surface border border-gold/35 overflow-hidden shadow-stage group">
+            <div class="relative h-56 bg-gradient-to-br from-crimson via-charcoal to-crimsonDark overflow-hidden">
+              <!-- FEST PHOTO 3: assets/fest-3.jpg -->
+              <img
+                src="assets/fest-3.jpg"
+                alt="Society Showcases and Cultural Performances"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center p-5 text-center border-2 border-dashed border-gold/40">
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-gold mb-1">FEST PHOTO SLOT 03 • assets/fest-3.jpg</span>
+                <div class="font-display text-2xl font-bold uppercase text-white">SOCIETY SHOWCASES</div>
+                <p class="text-xs text-offwhite/75 mt-1">Dance, music, dramatics &amp; unplugged sets</p>
+              </div>
+            </div>
+            <figcaption class="p-4 flex items-center justify-between gap-2 border-t border-white/10">
+              <span class="font-semibold text-xs sm:text-sm text-white">Society Showcases &amp; Unplugged Sets</span>
+              <span class="text-[11px] font-bold uppercase text-gold">Amphitheatre</span>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-2xl bg-surface border border-white/15 overflow-hidden shadow-stage group">
+            <div class="relative h-56 bg-gradient-to-br from-surface via-crimsonDark to-charcoal overflow-hidden">
+              <!-- FEST PHOTO 4: assets/fest-4.jpg -->
+              <img
+                src="assets/fest-4.jpg"
+                alt="Brand Activation Stalls at SPLENDOUR"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center p-5 text-center border-2 border-dashed border-gold/35">
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-gold mb-1">FEST PHOTO SLOT 04 • assets/fest-4.jpg</span>
+                <div class="font-display text-2xl font-bold uppercase text-white">BRAND ACTIVATION ZONES</div>
+                <p class="text-xs text-offwhite/75 mt-1">Interactive booths &amp; youth engagement</p>
+              </div>
+            </div>
+            <figcaption class="p-4 flex items-center justify-between gap-2 border-t border-white/10">
+              <span class="font-semibold text-xs sm:text-sm text-white">Brand Activation &amp; Experience Stalls</span>
+              <span class="text-[11px] font-bold uppercase text-gold">Central Lawn</span>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-2xl bg-surface border border-white/15 overflow-hidden shadow-stage group">
+            <div class="relative h-56 bg-gradient-to-br from-crimsonDark via-surface to-charcoal overflow-hidden">
+              <!-- FEST PHOTO 5: assets/fest-5.jpg -->
+              <img
+                src="assets/fest-5.jpg"
+                alt="Food Court and Carnival Rides"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center p-5 text-center border-2 border-dashed border-gold/35">
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-gold mb-1">FEST PHOTO SLOT 05 • assets/fest-5.jpg</span>
+                <div class="font-display text-2xl font-bold uppercase text-white">FOOD STALLS &amp; RIDES</div>
+                <p class="text-xs text-offwhite/75 mt-1">All-day campus carnival &amp; refreshment hubs</p>
+              </div>
+            </div>
+            <figcaption class="p-4 flex items-center justify-between gap-2 border-t border-white/10">
+              <span class="font-semibold text-xs sm:text-sm text-white">Food Court, Stalls &amp; Rides</span>
+              <span class="text-[11px] font-bold uppercase text-gold">Outer Canteen</span>
+            </figcaption>
+          </figure>
+
+          <figure class="rounded-2xl bg-surface border border-white/15 overflow-hidden shadow-stage group">
+            <div class="relative h-56 bg-gradient-to-br from-charcoal via-crimson to-crimsonDark overflow-hidden">
+              <!-- FEST PHOTO 6: assets/fest-6.jpg -->
+              <img
+                src="assets/fest-6.jpg"
+                alt="Star Night Finale at Ram Lal Anand College"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full flex flex-col items-center justify-center p-5 text-center border-2 border-dashed border-gold/35">
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-gold mb-1">FEST PHOTO SLOT 06 • assets/fest-6.jpg</span>
+                <div class="font-display text-2xl font-bold uppercase text-white">FINALE &amp; MEDIA BUZZ</div>
+                <p class="text-xs text-offwhite/75 mt-1">Press coverage, DU handles &amp; closing night</p>
+              </div>
+            </div>
+            <figcaption class="p-4 flex items-center justify-between gap-2 border-t border-white/10">
+              <span class="font-semibold text-xs sm:text-sm text-white">Closing Night &amp; Festival Finale</span>
+              <span class="text-[11px] font-bold uppercase text-gold">RLAC • DU</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- Major Past Sponsors: All 28 Brands with Empty Logo Image Slots -->
+      <div>
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold">BRAND TRUST &amp; PARTNERSHIPS</span>
+          <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-1">
+            MAJOR PAST SPONSORS
+          </h2>
+          <p class="mt-2.5 text-xs sm:text-sm text-offwhite/80">
+            All 28 past brand partners with dedicated empty logo slots (<code class="text-gold">assets/sponsor-1.png</code> – <code class="text-gold">assets/sponsor-28.png</code>).
+          </p>
+        </div>
+
+        <div id="past-sponsors-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4">
+          <!-- Populated cleanly via JS with assets/sponsor-1.png .. sponsor-28.png -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       10. PARTNER & SPONSORSHIP INQUIRY DESK (SELF-FILLED CATEGORY + DUAL MAILTO)
+       ======================================================================= -->
+  <section id="partner-desk" class="py-16 sm:py-24 bg-surface border-b border-white/10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-charcoal border border-gold/40 p-6 sm:p-10 lg:p-12 shadow-stage">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold">SPONSORSHIP &amp; PARTNERSHIP DESK</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold uppercase text-white mt-1">
+            PARTNER INQUIRY &amp; BRIEF GENERATOR
+          </h2>
+          <p class="mt-2.5 text-xs sm:text-sm text-offwhite/80">
+            Enter your desired <strong class="text-gold">Partnership Category</strong> freely in your own words. Submitting prepares a structured brief addressed directly to both
+            <a href="mailto:studentunion@rla.du.ac.in" class="text-gold underline hover:text-white">studentunion@rla.du.ac.in</a> and
+            <a href="mailto:splendour@rla.du.ac.in" class="text-gold underline hover:text-white">splendour@rla.du.ac.in</a>.
+          </p>
+        </div>
+
+        <form id="partner-form" class="space-y-5" novalidate>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="orgName" class="block text-xs font-bold uppercase tracking-wider text-offwhite mb-2">
+                Organization / Brand Name <span class="text-crimson">*</span>
+              </label>
+              <input
+                type="text"
+                id="orgName"
+                name="orgName"
+                required
+                placeholder="e.g., Brand or Organization Name"
+                class="w-full px-4 py-3 rounded-xl bg-surface border border-white/15 text-white placeholder-offwhite/40 text-sm focus:outline-none focus:border-gold"
+              />
+            </div>
+
+            <div>
+              <label for="contactPerson" class="block text-xs font-bold uppercase tracking-wider text-offwhite mb-2">
+                Contact Person &amp; Designation <span class="text-crimson">*</span>
+              </label>
+              <input
+                type="text"
+                id="contactPerson"
+                name="contactPerson"
+                required
+                placeholder="e.g., Full Name, Marketing Lead"
+                class="w-full px-4 py-3 rounded-xl bg-surface border border-white/15 text-white placeholder-offwhite/40 text-sm focus:outline-none focus:border-gold"
+              />
+            </div>
+          </div>
+
+          <!-- Free-Text Self-Filled Partnership Category (NOT a <select> dropdown) -->
+          <div>
+            <label for="category" class="block text-xs font-bold uppercase tracking-wider text-gold mb-2">
+              Partnership Category (Self-Filled) <span class="text-crimson">*</span>
+            </label>
+            <input
+              type="text"
+              id="category"
+              name="category"
+              required
+              placeholder="Write your own partnership category (e.g., Title Sponsor, Co-Title, Powered By, Pronite Sponsor, Food Stall, Activation Stall, Custom Strategic Partner)..."
+              class="w-full px-4 py-3 rounded-xl bg-surface border border-gold/50 text-white placeholder-offwhite/45 text-sm focus:outline-none focus:border-gold"
+            />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="email" class="block text-xs font-bold uppercase tracking-wider text-offwhite mb-2">
+                Official Email <span class="text-crimson">*</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="name@company.com"
+                class="w-full px-4 py-3 rounded-xl bg-surface border border-white/15 text-white placeholder-offwhite/40 text-sm focus:outline-none focus:border-gold"
+              />
+            </div>
+
+            <div>
+              <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-offwhite mb-2">
+                Phone / WhatsApp <span class="text-crimson">*</span>
+              </label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                required
+                placeholder="+91 9XXXXXXXXX"
+                class="w-full px-4 py-3 rounded-xl bg-surface border border-white/15 text-white placeholder-offwhite/40 text-sm focus:outline-none focus:border-gold"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="message" class="block text-xs font-bold uppercase tracking-wider text-offwhite mb-2">
+              Deliverables / Activation Notes
+            </label>
+            <textarea
+              id="message"
+              name="message"
+              rows="3"
+              placeholder="Share deliverables, stall space requirements, or custom collaboration ideas..."
+              class="w-full px-4 py-3 rounded-xl bg-surface border border-white/15 text-white placeholder-offwhite/40 text-sm focus:outline-none focus:border-gold"
+            ></textarea>
+          </div>
+
+          <div id="form-error" class="hidden p-3.5 rounded-xl bg-crimson/35 border border-crimson text-white text-xs font-semibold"></div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
+            <div class="text-xs text-offwhite/75 text-center sm:text-left">
+              Recipients: <strong class="text-gold">studentunion@rla.du.ac.in</strong> &amp; <strong class="text-gold">splendour@rla.du.ac.in</strong>
+            </div>
+            <button type="submit" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-crimson hover:bg-crimson/90 text-white font-bold uppercase tracking-wider text-sm border border-gold/60 shadow-crimsonGlow transition-all">
+              Prepare Partnership Brief
+            </button>
+          </div>
+        </form>
+
+        <!-- Formatted Brief Output + Dual Mailto & Copy -->
+        <div id="inquiry-confirmation" class="hidden mt-8 p-6 rounded-2xl bg-surface border-2 border-gold">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded bg-gold text-charcoal text-[10px] font-extrabold uppercase tracking-widest">
+                BRIEF READY TO SEND
+              </span>
+              <h3 class="font-display text-2xl font-bold uppercase text-white mt-2">
+                Addressed to studentunion@rla.du.ac.in &amp; splendour@rla.du.ac.in
+              </h3>
+            </div>
+            <button id="reset-form-btn" type="button" class="text-xs text-gold hover:underline font-semibold shrink-0">
+              Edit Form
+            </button>
+          </div>
+
+          <pre id="summary-preview" class="mt-4 p-4 rounded-xl bg-charcoal border border-white/10 text-xs text-offwhite/90 whitespace-pre-wrap font-mono"></pre>
+
+          <div class="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <a id="mailto-both-btn" href="mailto:studentunion@rla.du.ac.in,splendour@rla.du.ac.in" class="py-3 px-4 rounded-xl bg-crimson hover:bg-crimson/90 text-white font-bold uppercase tracking-wider text-xs text-center border border-gold/55 transition-all">
+              Email Both Official IDs →
+            </a>
+            <a id="mailto-union-btn" href="mailto:studentunion@rla.du.ac.in" class="py-3 px-4 rounded-xl bg-charcoal hover:bg-crimson/40 text-gold font-bold uppercase tracking-wider text-xs text-center border border-gold/45 transition-all">
+              Email studentunion@rla.du.ac.in
+            </a>
+            <button id="copy-brief-btn" type="button" class="py-3 px-4 rounded-xl bg-gold hover:bg-goldLight text-charcoal font-extrabold uppercase tracking-wider text-xs transition-all">
+              Copy Brief Text
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       11. TWO DEDICATED LEADERSHIP & CAMPUS IMAGE TABS AT END OF WEBSITE
+       ======================================================================= -->
+  <section id="leadership-campus" class="py-16 sm:py-24 bg-charcoal border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-gold">LEADERSHIP &amp; HOST CAMPUS</span>
+        <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white mt-1">
+          STUDENTS' UNION &amp; INSTITUTION
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Tab 1: Students' Union President Image Slot (assets/president.jpg) -->
+        <figure class="rounded-2xl bg-surface border border-gold/45 overflow-hidden shadow-stage flex flex-col">
+          <div class="relative h-72 sm:h-80 bg-charcoal/90 flex items-center justify-center overflow-hidden p-4">
+            <!-- PRESIDENT IMAGE SLOT: assets/president.jpg -->
+            <img
+              src="assets/president.jpg"
+              alt="Aayush Gautam — President, Students' Union, Ram Lal Anand College"
+              loading="lazy"
+              class="w-full h-full object-cover rounded-xl"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-full rounded-xl border-2 border-dashed border-gold/55 bg-surface/80 flex flex-col items-center justify-center p-6 text-center">
+              <span class="px-3 py-1 rounded-full bg-crimson/35 border border-gold/40 text-[10px] font-extrabold uppercase tracking-widest text-gold mb-2">
+                PRESIDENT IMAGE SLOT
+              </span>
+              <div class="font-display text-2xl font-bold uppercase text-white">STUDENTS' UNION PRESIDENT</div>
+              <p class="text-xs text-offwhite/75 mt-1.5 font-mono">assets/president.jpg</p>
+            </div>
+          </div>
+          <figcaption class="p-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <div class="font-display text-xl font-bold uppercase text-white">AAYUSH GAUTAM</div>
+              <div class="text-xs text-gold font-semibold uppercase tracking-wider">President, Students' Union</div>
+            </div>
+            <a href="tel:+919911284306" class="text-xs font-bold text-offwhite hover:text-gold transition-colors">
+              +91 99112 84306
+            </a>
+          </figcaption>
+        </figure>
+
+        <!-- Tab 2: Ram Lal Anand College Campus Image Slot (assets/college.jpg) -->
+        <figure class="rounded-2xl bg-surface border border-gold/45 overflow-hidden shadow-stage flex flex-col">
+          <div class="relative h-72 sm:h-80 bg-charcoal/90 flex items-center justify-center overflow-hidden p-4">
+            <!-- COLLEGE IMAGE SLOT: assets/college.jpg -->
+            <img
+              src="assets/college.jpg"
+              alt="Ram Lal Anand College Campus, University of Delhi"
+              loading="lazy"
+              class="w-full h-full object-cover rounded-xl"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-full rounded-xl border-2 border-dashed border-gold/55 bg-surface/80 flex flex-col items-center justify-center p-6 text-center">
+              <span class="px-3 py-1 rounded-full bg-crimson/35 border border-gold/40 text-[10px] font-extrabold uppercase tracking-widest text-gold mb-2">
+                COLLEGE IMAGE SLOT
+              </span>
+              <div class="font-display text-2xl font-bold uppercase text-white">CAMPUS PHOTOGRAPH</div>
+              <p class="text-xs text-offwhite/75 mt-1.5 font-mono">assets/college.jpg</p>
+            </div>
+          </div>
+          <figcaption class="p-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="font-display text-xl font-bold uppercase text-white underline decoration-gold/70 hover:text-gold transition-colors">
+                RAM LAL ANAND COLLEGE
+              </a>
+              <div class="text-xs text-gold font-semibold uppercase tracking-wider">University of Delhi • South Campus</div>
+            </div>
+            <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-offwhite hover:text-gold transition-colors">
+              rlacollege.edu.in ↗
+            </a>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       12. OFFICIAL CONTACTS & INSTITUTIONAL FOOTER
+       ======================================================================= -->
+  <footer id="contact" class="bg-surface pt-14 pb-10 text-offwhite/85">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+        <!-- Institutional Brand & Address -->
+        <div class="lg:col-span-4">
+          <div class="font-display text-3xl font-bold uppercase text-white">
+            SPLENDOUR <span class="text-gold">'27</span>
+          </div>
+          <div class="text-xs font-bold uppercase tracking-widest text-gold mt-1">
+            Zindagi Unplugged: Raw and Unfiltered
+          </div>
+          <p class="mt-3 text-xs sm:text-sm text-offwhite/75 leading-relaxed">
+            Annual Cultural Fest presented by the Students' Union of
+            <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="underline decoration-gold/75 text-white font-semibold hover:text-gold transition-colors">Ram Lal Anand College</a>,
+            University of Delhi (Est. 1964 • NAAC 'A+' • NIRF Rank #90 • ISO 21001:2018 &amp; ISO 9001:2015 Certified).
+          </p>
+          <p class="mt-3 text-xs text-offwhite/80">
+            Benito Juarez Road, South Campus, New Delhi – 110021
+          </p>
+        </div>
+
+        <!-- Key Contacts -->
+        <div class="lg:col-span-4">
+          <h4 class="font-display text-xl font-bold uppercase text-white tracking-wider">Official Contacts</h4>
+          <div class="mt-4 space-y-3.5 text-xs sm:text-sm">
+            <div class="p-3.5 rounded-xl bg-charcoal border border-white/10">
+              <div class="font-bold text-gold uppercase">Aayush Gautam</div>
+              <div class="text-xs text-offwhite/80">President, Students' Union</div>
+              <a href="tel:+919911284306" class="text-white hover:text-gold font-semibold block mt-1">+91 99112 84306</a>
+            </div>
+            <div class="p-3.5 rounded-xl bg-charcoal border border-white/10">
+              <div class="font-bold text-gold uppercase">Piyush Raj</div>
+              <div class="text-xs text-offwhite/80">Sponsorship Head, Splendour '27</div>
+              <a href="tel:+919122826333" class="text-white hover:text-gold font-semibold block mt-1">+91 91228 26333</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Emails & Instagram Handles -->
+        <div class="lg:col-span-4">
+          <h4 class="font-display text-xl font-bold uppercase text-white tracking-wider">Emails &amp; Social Handles</h4>
+          <ul class="mt-4 space-y-3 text-xs sm:text-sm">
+            <li>
+              <span class="text-offwhite/60 block text-[11px] uppercase">Students' Union Email</span>
+              <a href="mailto:studentunion@rla.du.ac.in" class="text-gold hover:underline font-semibold break-all">
+                studentunion@rla.du.ac.in
+              </a>
+            </li>
+            <li>
+              <span class="text-offwhite/60 block text-[11px] uppercase">Splendour Official Email</span>
+              <a href="mailto:splendour@rla.du.ac.in" class="text-gold hover:underline font-semibold break-all">
+                splendour@rla.du.ac.in
+              </a>
+            </li>
+            <li>
+              <span class="text-offwhite/60 block text-[11px] uppercase mb-1">Official Instagram Handles</span>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="https://www.instagram.com/rlacstudentsunion/" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-charcoal border border-gold/40 text-white hover:text-gold font-semibold text-xs transition-colors">
+                  @rlacstudentsunion
+                </a>
+                <a href="https://www.instagram.com/rlacsplendour/" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-charcoal border border-gold/40 text-white hover:text-gold font-semibold text-xs transition-colors">
+                  @rlacsplendour
+                </a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-offwhite/65 text-center sm:text-left">
+        <p>
+          © 2027 SPLENDOUR '27 •
+          <a href="https://rlacollege.edu.in/" target="_blank" rel="noopener noreferrer" class="underline decoration-gold/60 text-white hover:text-gold transition-colors">Ram Lal Anand College</a>,
+          University of Delhi
+        </p>
+        <p class="text-gold font-semibold">Zindagi Unplugged: Raw and Unfiltered</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm px-5 py-3.5 rounded-xl bg-charcoal border border-gold text-white text-xs font-semibold shadow-stage">
+    <span id="toast-message">Notification</span>
+  </div>
+
+  <!-- =======================================================================
+       JAVASCRIPT: COUNTDOWN, ARTIST/MEDIA/SPONSOR SLOTS & BRIEF BUILDER
+       ======================================================================= -->
+  <script>
+    // Toast Notification Helper
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3600);
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('icon-menu-open');
+    const iconClose = document.getElementById('icon-menu-close');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    // Live Countdown to March 18, 2027 (IST)
+    const targetTimestamp = new Date('2027-03-18T10:00:00+05:30').getTime();
+
+    function updateCountdown() {
+      const diff = Math.max(0, targetTimestamp - Date.now());
+      document.getElementById('cd-days').textContent = String(Math.floor(diff / (1000 * 60 * 60 * 24))).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(Math.floor((diff / (1000 * 60 * 60)) % 24)).padStart(2, '0');
+      document.getElementById('cd-minutes').textContent = String(Math.floor((diff / 1000 / 60) % 60)).padStart(2, '0');
+      document.getElementById('cd-seconds').textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // 1. Expected Artists Grid (6 Blank Framed Image-and-Name Slots)
+    const expectedArtistsGrid = document.getElementById('expected-artists-grid');
+    if (expectedArtistsGrid) {
+      expectedArtistsGrid.innerHTML = Array.from({ length: 6 }, (_, i) => {
+        const slotNum = i + 1;
+        const filePath = `assets/artist-expected-${slotNum}.jpg`;
+        return `
+          <div class="rounded-2xl bg-surface border border-gold/35 overflow-hidden flex flex-col">
+            <div class="relative h-56 bg-charcoal/90 p-3 flex items-center justify-center overflow-hidden">
+              <!-- EXPECTED ARTIST SLOT ${slotNum}: ${filePath} -->
+              <img
+                src="${filePath}"
+                alt="Expected Artist Slot ${slotNum}"
+                loading="lazy"
+                class="w-full h-full object-cover rounded-xl"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full rounded-xl border-2 border-dashed border-gold/45 bg-surface/75 flex flex-col items-center justify-center p-4 text-center">
+                <span class="px-2.5 py-0.5 rounded bg-crimson/40 border border-gold/40 text-[10px] font-extrabold uppercase tracking-widest text-gold mb-2">
+                  LINEUP REVEALING SOON
+                </span>
+                <div class="font-display text-lg font-bold uppercase text-white">ADD IMAGE SLOT</div>
+                <span class="text-[11px] text-offwhite/65 font-mono mt-1">${filePath}</span>
+              </div>
+            </div>
+            <div class="p-4 border-t border-white/10 text-center">
+              <div class="h-6 rounded-lg border border-dashed border-white/15 bg-charcoal/60 flex items-center justify-center text-[11px] font-bold uppercase tracking-widest text-gold/85">
+                ARTIST NAME — COMING SOON
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 2. Past Artists Grid (All 14 Artists with Empty Image Slots)
+    const pastArtists = [
+      'Akhil Sachdeva',
+      'Mohamad Irfan',
+      'Shivam Chowhan',
+      'Kunal BBX',
+      'Khasa Aala Chahar',
+      'Sufinama',
+      'Jassi Gill',
+      'Babbal Rai',
+      'Spectra Music',
+      'Ndee Kundu',
+      'Gippy Grewal',
+      'DJ Suit Up',
+      'Hmshakls',
+      'Revoic'
+    ];
+
+    const pastArtistsGrid = document.getElementById('past-artists-grid');
+    if (pastArtistsGrid) {
+      pastArtistsGrid.innerHTML = pastArtists.map((artistName, idx) => {
+        const slotNum = idx + 1;
+        const filePath = `assets/artist-past-${slotNum}.jpg`;
+        return `
+          <div class="rounded-2xl bg-surface border border-white/12 hover:border-gold/55 overflow-hidden flex flex-col transition-all">
+            <div class="relative h-36 bg-charcoal/90 p-2 flex items-center justify-center overflow-hidden">
+              <!-- PAST ARTIST ${slotNum}: ${filePath} -->
+              <img
+                src="${filePath}"
+                alt="${artistName}"
+                loading="lazy"
+                class="w-full h-full object-cover rounded-xl"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full rounded-xl border border-dashed border-gold/40 bg-surface/75 flex flex-col items-center justify-center p-2 text-center">
+                <span class="text-[9px] font-extrabold uppercase tracking-wider text-gold">ADD ARTIST IMAGE</span>
+                <span class="text-[8px] text-offwhite/55 font-mono mt-0.5">artist-past-${slotNum}.jpg</span>
+              </div>
+            </div>
+            <div class="p-3 border-t border-white/10 text-center flex-1 flex items-center justify-center">
+              <div class="font-display text-sm sm:text-base font-bold uppercase text-white leading-tight">
+                ${artistName}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 3. Past Media Partners Grid (10 Empty Framed Logo Slots)
+    const mediaPartnersGrid = document.getElementById('media-partners-grid');
+    if (mediaPartnersGrid) {
+      mediaPartnersGrid.innerHTML = Array.from({ length: 10 }, (_, idx) => {
+        const slotNum = idx + 1;
+        const filePath = `assets/media-${slotNum}.png`;
+        return `
+          <div class="rounded-2xl bg-charcoal border border-gold/30 hover:border-gold/60 p-3 h-28 flex items-center justify-center overflow-hidden transition-all">
+            <!-- MEDIA PARTNER LOGO ${slotNum}: ${filePath} -->
+            <img
+              src="${filePath}"
+              alt="Past Media Partner Logo ${slotNum}"
+              loading="lazy"
+              class="max-h-16 w-auto object-contain"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden w-full h-full rounded-xl border border-dashed border-gold/40 bg-surface/70 flex flex-col items-center justify-center p-2 text-center">
+              <span class="text-[9px] font-extrabold uppercase tracking-wider text-gold">MEDIA PARTNER LOGO SLOT</span>
+              <span class="text-[8px] text-offwhite/55 font-mono mt-0.5">media-${slotNum}.png</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 4. Major Past Sponsors Grid (All 28 Brands with Empty Logo Slots)
+    const majorPastSponsors = [
+      'Pepsi',
+      'Coke Studio',
+      'Taco Bell',
+      'Monster',
+      'Nescafé',
+      'JioSaavn',
+      'Sparx',
+      'Royal Enfield',
+      'TVS',
+      'Honda',
+      'EaseMyTrip',
+      'AbhiBus',
+      'Unacademy',
+      'Drishti',
+      'LIC',
+      'Union Bank',
+      'StockGro',
+      'EazyDiner',
+      'Denver',
+      'Envy',
+      'Fresca',
+      'Evepaper',
+      'Viberse',
+      'SkyJumper',
+      'Gem Mines',
+      'Laminex',
+      'Indian Mountaineering Foundation',
+      'Sponsor-Hub'
+    ];
+
+    const pastSponsorsGrid = document.getElementById('past-sponsors-grid');
+    if (pastSponsorsGrid) {
+      pastSponsorsGrid.innerHTML = majorPastSponsors.map((brandName, idx) => {
+        const slotNum = idx + 1;
+        const filePath = `assets/sponsor-${slotNum}.png`;
+        return `
+          <div class="rounded-2xl bg-surface border border-gold/30 hover:border-gold p-3 flex flex-col justify-between text-center min-h-[124px] transition-all">
+            <div class="h-14 rounded-xl bg-charcoal/80 p-1.5 flex items-center justify-center overflow-hidden">
+              <!-- PAST SPONSOR LOGO ${slotNum}: ${filePath} -->
+              <img
+                src="${filePath}"
+                alt="${brandName} Logo"
+                loading="lazy"
+                class="max-h-11 w-auto object-contain"
+                onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+              />
+              <div class="hidden w-full h-full rounded-lg border border-dashed border-gold/40 flex flex-col items-center justify-center px-1">
+                <span class="text-[8px] font-extrabold uppercase tracking-wider text-gold">ADD LOGO</span>
+                <span class="text-[7px] text-offwhite/55 font-mono">sponsor-${slotNum}.png</span>
+              </div>
+            </div>
+            <div class="mt-2 font-display text-xs sm:text-sm font-bold uppercase tracking-wide text-white leading-tight">
+              ${brandName}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 5. Partner & Sponsorship Inquiry Form (Self-Filled Category + Dual Mailto)
+    const partnerForm = document.getElementById('partner-form');
+    const formError = document.getElementById('form-error');
+    const inquiryConfirmation = document.getElementById('inquiry-confirmation');
+    const summaryPreview = document.getElementById('summary-preview');
+    const mailtoBothBtn = document.getElementById('mailto-both-btn');
+    const mailtoUnionBtn = document.getElementById('mailto-union-btn');
+    const copyBriefBtn = document.getElementById('copy-brief-btn');
+    const resetFormBtn = document.getElementById('reset-form-btn');
+
+    partnerForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formError.classList.add('hidden');
+
+      const orgName = document.getElementById('orgName').value.trim();
+      const contactPerson = document.getElementById('contactPerson').value.trim();
+      const category = document.getElementById('category').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const message = document.getElementById('message').value.trim() || 'Requesting SPLENDOUR \'27 partnership & sponsorship details.';
+
+      if (!orgName || !contactPerson || !category || !email || !phone) {
+        formError.textContent = 'Please complete Organization, Contact Person, Partnership Category, Official Email, and Phone/WhatsApp.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        formError.textContent = 'Please enter a valid official email address.';
+        formError.classList.remove('hidden');
+        return;
+      }
+
+      const formattedBrief =
+`SPLENDOUR '27 — PARTNERSHIP & SPONSORSHIP INQUIRY
+Ram Lal Anand College, University of Delhi (Est. 1964)
+--------------------------------------------------
+Organization / Brand : ${orgName}
+Contact Person       : ${contactPerson}
+Partnership Category : ${category}
+Official Email       : ${email}
+Phone / WhatsApp     : ${phone}
+Deliverables / Notes : ${message}
+--------------------------------------------------
+Addressed To         : studentunion@rla.du.ac.in, splendour@rla.du.ac.in`;
+
+      summaryPreview.textContent = formattedBrief;
+
+      const subject = encodeURIComponent(`SPLENDOUR '27 Partnership Inquiry — ${orgName} (${category})`);
+      const body = encodeURIComponent(formattedBrief);
+
+      mailtoBothBtn.href = `mailto:studentunion@rla.du.ac.in,splendour@rla.du.ac.in?subject=${subject}&body=${body}`;
+      mailtoUnionBtn.href = `mailto:studentunion@rla.du.ac.in?cc=splendour@rla.du.ac.in&subject=${subject}&body=${body}`;
+
+      partnerForm.classList.add('hidden');
+      inquiryConfirmation.classList.remove('hidden');
+      showToast('Brief prepared for studentunion@rla.du.ac.in & splendour@rla.du.ac.in');
+    });
+
+    resetFormBtn.addEventListener('click', () => {
+      inquiryConfirmation.classList.add('hidden');
+      partnerForm.classList.remove('hidden');
+    });
+
+    copyBriefBtn.addEventListener('click', () => {
+      const tempTextarea = document.createElement('textarea');
+      tempTextarea.value = summaryPreview.textContent;
+      tempTextarea.style.position = 'fixed';
+      tempTextarea.style.left = '-9999px';
+      document.body.appendChild(tempTextarea);
+      tempTextarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('Partnership brief copied to clipboard!');
+      } catch (err) {
+        showToast('Please select and copy the brief text manually.');
+      }
+      document.body.removeChild(tempTextarea);
+    });
+  </script>
+</body>
+</html>
